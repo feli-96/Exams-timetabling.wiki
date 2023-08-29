@@ -17,6 +17,6 @@ The app will read and import data from various data from various sources, it wil
         To access internet in some areas is difficult like in rural areas and its costly thus institutions in those areas may resist 
           to using this system.                  
 ## Assignment two
-## Flocharts
+## Flowcharts
 ![flowcharts](https://github.com/feli-96/Exams-timetabling/assets/140396133/fa089fcc-e248-417b-ba35-b3024918253a)
 
